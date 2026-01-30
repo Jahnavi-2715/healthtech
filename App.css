@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: url('./assets/bg.jpg') no-repeat center center/cover;
+    min-height: 100vh;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.55);
+    min-height: 100vh;
+    padding-top: 60px;
+}
+
+.container {
+    background: white;
+    width: 380px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+h2 {
+    color:#0f1015;
+    margin-bottom: 20px;
+}
+
+input,
+textarea {
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: none;
+    background: #1cc88a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #17a673;
+}
+
+.result-card {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #f8f9fc;
+    border: 1px solid #ddd;
+}
+
+.navbar {
+    background: #e7e7e9;
+    padding: 15px 25px;
+    color: rgb(154, 210, 227);
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+}
+.dashboard-container {
+    text-align: center;
+    color: white;
+}
+
+.card-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 260px;
+    padding: 20px;
+    border-radius: 12px;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.card img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.card button {
+    background: white;
+    color: black;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.blue {
+    background: #97adf0;
+}
+
+.green {
+    background: #a5f5d8;
+}
+
+.red {
+    background: #de938c;
+}
